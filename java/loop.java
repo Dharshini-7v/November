@@ -11,7 +11,9 @@ public class loop {
             s+=i;
         }
         System.out.println("sum of i values"+s);
-        
+        for(int i=0;i<10;i++){
+            System.out.println(i*"*",end=' ');
+        }
     }
     
 }
